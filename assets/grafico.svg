@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="442" viewBox="0 0 880 442" font-family="DejaVu Sans, sans-serif">
+<rect width="880" height="442" fill="#f4ecd9"/>
+<text x="24" y="36" font-size="21" font-weight="bold" fill="#3a2e1c">ARA 774 — peso das bases e da demo (MB, aprox.)</text>
+<text x="180" y="77" font-size="14" text-anchor="end" fill="#3a2e1c">scratch (vazia)</text>
+<rect x="190" y="60" width="2" height="24" rx="4" fill="#8a7a5c"/>
+<text x="200" y="77" font-size="14" fill="#3a2e1c">0.0 MB</text>
+<text x="180" y="121" font-size="14" text-anchor="end" fill="#3a2e1c">alpine</text>
+<rect x="190" y="104" width="9" height="24" rx="4" fill="#8a7a5c"/>
+<text x="207" y="121" font-size="14" fill="#3a2e1c">3.6 MB</text>
+<text x="180" y="165" font-size="14" text-anchor="end" fill="#3a2e1c">distroless/base</text>
+<rect x="190" y="148" width="57" height="24" rx="4" fill="#8a7a5c"/>
+<text x="255" y="165" font-size="14" fill="#3a2e1c">22.0 MB</text>
+<text x="180" y="209" font-size="14" text-anchor="end" fill="#3a2e1c">debian slim</text>
+<rect x="190" y="192" width="195" height="24" rx="4" fill="#8a7a5c"/>
+<text x="393" y="209" font-size="14" fill="#3a2e1c">74.8 MB</text>
+<text x="180" y="253" font-size="14" text-anchor="end" fill="#3a2e1c">ubuntu</text>
+<rect x="190" y="236" width="203" height="24" rx="4" fill="#8a7a5c"/>
+<text x="401" y="253" font-size="14" fill="#3a2e1c">78.1 MB</text>
+<text x="180" y="297" font-size="14" text-anchor="end" fill="#3a2e1c">debian (completa)</text>
+<rect x="190" y="280" width="305" height="24" rx="4" fill="#8a7a5c"/>
+<text x="503" y="297" font-size="14" fill="#3a2e1c">117.0 MB</text>
+<text x="180" y="341" font-size="14" text-anchor="end" fill="#3a2e1c">demo: antes</text>
+<rect x="190" y="324" width="600" height="24" rx="4" fill="#b3402a"/>
+<text x="798" y="341" font-size="14" fill="#3a2e1c">230.5 MB</text>
+<text x="180" y="385" font-size="14" text-anchor="end" fill="#3a2e1c">demo: depois</text>
+<rect x="190" y="368" width="48" height="24" rx="4" fill="#3f7a3a"/>
+<text x="246" y="385" font-size="14" fill="#3a2e1c">18.2 MB</text>
+</svg>
